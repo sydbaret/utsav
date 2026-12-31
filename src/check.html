@@ -1,0 +1,117 @@
+<aside id="check" aria-label="Device motion test">
+  <style>
+    #check{position:fixed;z-index:10;bottom:max(10px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(94vw,580px);max-height:48svh;overflow:auto;background:var(--panel);color:var(--fg);padding:16px;box-shadow:0 8px 44px #10061455;border:1px solid var(--rules);border-radius:22px;font:14px/1.45 var(--sans)}
+    #check div{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    #check h2{font-size:19px}
+    #check p{margin-top:7px}
+    #check details{margin-top:10px}
+    #check summary{cursor:pointer;font-weight:600}
+    #check table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+    #check th,#check td{padding:6px 3px;border-bottom:1px solid var(--rules);text-align:right}
+    #check th:first-child,#check td:first-child{text-align:left}
+  </style>
+  <div><h2>Device motion test</h2><button class="primary" id="run">Run all 16</button></div>
+  <p id="result" aria-live="polite">Simulate taps and drags in both directions on this screen. Keep this tab visible for about 40 seconds. The first switch plays both sounds if enabled.</p>
+  <details hidden id="report"><summary>Frame timings</summary>
+    <p>Each row covers four gestures. P95 is the interval that 95% of measured frames met or beat. A long interval takes over 1.5 times the usual refresh interval. These are browser callback times, not hardware input latency.</p>
+    <table><thead><tr><th>Festival</th><th>Pass</th><th>P95</th><th>Long</th></tr></thead><tbody id="scores"></tbody></table>
+  </details>
+</aside>
+<script>
+(()=>{
+  'use strict';
+  const $=id=>document.getElementById(id);
+  const run=$('run'),result=$('result'),report=$('report'),scores=$('scores');
+  const query=matchMedia('(prefers-reduced-motion: reduce)');
+  const Switch=customElements.get('utsav-switch');
+  let busy=false,stop=false;
+  const tiles=[...$('rail').children];
+  const nextFrame=()=>new Promise(resolve=>requestAnimationFrame(resolve));
+  const check=()=>{
+    if(stop||document.hidden)throw Error('Test stopped. Keep the tab in view while testing.');
+    if(query.matches)throw Error('Reduced motion is on. Switches change instantly, so frame timing is unavailable.')
+  };
+  const quantile=(values,f)=>[...values].sort((a,b)=>a-b)[Math.floor((values.length-1)*f)];
+  document.addEventListener('visibilitychange',()=>{if(document.hidden&&busy)stop=true});
+  async function gesture(sw,destination,drag,intervals){
+    const start=1-destination,rect=sw.getBoundingClientRect();
+    const point=p=>rect.left+rect.width*(154/sw.atlas.w+p*(1-308/sw.atlas.w));
+    const pointerType=matchMedia('(pointer:coarse)').matches?'touch':'mouse';
+    const send=(type,p)=>sw.dispatchEvent(new PointerEvent('pointer'+type,{
+      bubbles:true,isPrimary:true,pointerType,pointerId:81,button:0,buttons:type==='up'?0:1,
+      clientX:point(p),clientY:rect.top+rect.height/2
+    }));
+    sw.go(start,true);
+    const t0=await nextFrame();
+    let last=t0,prev=start,monotone=true,travelled=false;
+    const take=async()=>{
+      const now=await nextFrame();check();
+      if(now-last>0)intervals.push(now-last);last=now;
+      const p=sw.progress;
+      if((p-prev)*(destination-start)<-.0001)monotone=false;
+      if(p>.01&&p<.99)travelled=true;
+      prev=p;
+      if(now-t0>2400)throw Error('A gesture timed out. Run again with the page visible.');
+    };
+    send('down',start);
+    const end=start+.84*(destination-start);
+    if(drag){
+      while(last-t0<350){
+        send('move',start+(end-start)*((last-t0)/350));
+        await take()
+      }
+      send('move',end);await take()
+    }
+    send('up',drag?end:start);
+    do{await take()}while(sw.anim);
+    return monotone&&travelled&&sw.progress===destination&&sw.intent===destination
+  }
+  run.onclick=async()=>{
+    if(busy){stop=true;return}
+    busy=true;stop=false;run.textContent='Stop';scores.replaceChildren();report.hidden=true;report.open=false;
+    const wasMuted=Switch.muted;
+    const active=tiles.findIndex(b=>b.getAttribute('aria-current')==='true');
+    const product=()=>$('product').querySelector('utsav-switch');
+    const original=product().intent;
+    try{
+      check();
+      // This user gesture activates sound on browsers that require prior interaction.
+      if(!wasMuted&&product().ready)product().dispatchEvent(new PointerEvent('pointerdown',{pointerId:81,isPrimary:true,button:0,clientX:0}));
+      product().dispatchEvent(new PointerEvent('pointercancel',{pointerId:81,isPrimary:true}));
+      result.textContent='Measuring the refresh interval…';
+      const base=[];
+      let t=await nextFrame();
+      for(let j=0;j<30;j++){
+        const now=await nextFrame();if(now>t)base.push(now-t);t=now;check()
+      }
+      const interval=quantile(base,.5);
+      let total=0,long=0,passed=0;
+      for(const [i,b] of tiles.entries()){
+        check();Switch.muted=i!==0||wasMuted;b.click();
+        const sw=product(),times=[];
+        result.textContent=(i+1)+' / '+tiles.length+' · '+$('title').textContent;
+        const deadline=performance.now()+8000;
+        while(!sw.ready){
+          check();if(performance.now()>deadline)throw Error('Artwork did not load in time.');
+          await nextFrame()
+        }
+        sw.go(1,true);await new Promise(resolve=>setTimeout(resolve,210));
+        let successes=0;
+        for(const drag of [false,true])for(const to of [0,1]){
+          check();if(await gesture(sw,to,drag,times))successes++
+        }
+        const late=times.filter(ms=>ms>interval*1.5).length;
+        const tr=scores.insertRow();
+        for(const label of [sw.row[1],successes+'/4',quantile(times,.95).toFixed(1)+' ms',late+'/'+times.length])
+          tr.insertCell().textContent=label;
+        total+=times.length;long+=late;passed+=successes;
+      }
+      result.textContent=passed+' of '+tiles.length*4+' gestures passed. '+long+' of '+total+' intervals were long at '+Math.round(1000/interval)+' Hz. Viewport '+innerWidth+' × '+innerHeight+'.'
+    }catch(e){result.textContent=e.message}
+    finally{
+      Switch.muted=wasMuted;busy=false;run.textContent='Run again';report.hidden=!scores.rows.length;
+      if(active>=0){tiles[active].click();product().go(original,true)}
+    }
+  }
+})();
+</script>

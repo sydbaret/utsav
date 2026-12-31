@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Utsav • Festival switches</title>
+<style>/* STYLES */</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="pattern"></div><div class="pattern"></div><div class="daylight"></div><div class="stars"></div></div>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 52 52" width="45" height="45" aria-hidden="true"><g id="petals"></g><circle r="6" cx="26" cy="26" fill="#ffc463"/><circle r="3" cx="26" cy="26" fill="#a8351a"/></svg>
+    <span>Utsav</span><span class="brand-detail">Festival switches</span>
+  </div>
+  <div class="actions">
+    <button id="embed" class="quiet" aria-label="Embed code"><i data-i="code"></i><span>Embed</span></button>
+    <button id="download" aria-haspopup="dialog" class="primary"><i data-i="download"></i>Download<i data-i="down"></i></button>
+  </div>
+</header>
+<main>
+  <section class="stage" aria-labelledby="title">
+    <div class="intro">
+      <div class="kicker"><b></b><span id="region"></span><b></b></div>
+      <h1 id="title" aria-live="polite"></h1>
+      <p id="caption"></p>
+    </div>
+    <div class="showcase">
+      <button id="prev" aria-label="Previous festival" class="round multi"><i data-i="left"></i></button>
+      <div class="product" id="product"></div>
+      <button id="next" aria-label="Next festival" class="round multi"><i data-i="right"></i></button>
+    </div>
+    <div class="hint" id="use"><i data-i="move"></i>Drag or tap to switch</div>
+    <div class="controls">
+      <div class="steps" role="group" aria-label="Select colour mode">
+        <button data-position="0"><i data-i="sun"></i>Light</button>
+        <button data-position="1"><i data-i="moon"></i>Dark</button>
+      </div>
+      <div class="transport">
+        <button id="play" class="outline"></button>
+        <button id="sound" aria-label="Sound" aria-pressed="true" class="outline"></button>
+      </div>
+    </div>
+  </section>
+  <section class="collection multi" aria-label="Festival collection">
+    <div class="railHead">
+      <h2>Festivals <span id="counter"></span></h2>
+      <button class="quiet" id="all"><i data-i="grid"></i>View all</button>
+    </div>
+    <div class="rail" id="rail"></div>
+  </section>
+  <footer><button id="credits" class="quiet" aria-haspopup="dialog">Recording credits</button></footer>
+</main>
+<dialog id="modal" aria-labelledby="dialogtitle">
+  <div class="dialoghead"><h2 id="dialogtitle"></h2><button id="close" aria-label="Close" class="round"><i data-i="close"></i></button></div>
+  <div id="content"></div>
+</dialog>
+<div id="status" role="status" aria-live="polite"></div>
+<script id="runtime">/* RUNTIME */</script>
+<script id="data" type="application/json">/* DATA */</script>
+<script id="gallery">/* GALLERY */</script>
+</body>
+</html>
