@@ -1,0 +1,495 @@
+{
+  "credits": {
+    "dhak": {
+      "title": "Puja dhak.ogg",
+      "author": "Tito Dutta",
+      "license": "CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Puja_dhak.ogg",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "blast": {
+      "title": "Fireworks.ogg",
+      "author": "Stephan / pdsounds.org",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Fireworks.ogg",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "distant": {
+      "title": "Fireworks in distance 4.ogg",
+      "author": "ezwa / pdsounds.org",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Fireworks_in_distance_4.ogg",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "bow": {
+      "title": "Deep twang of loose bow string.ogg",
+      "author": "stephan / pdsounds.org",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Deep_twang_of_loose_bow_string.ogg",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "sticks": {
+      "title": "Claves.ogg",
+      "author": "Wikipedia-ce",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Claves.ogg",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "anklets": {
+      "title": "Ghunghroo Sound Weared by at Khajuraho Dance festival.ogg",
+      "author": "Satyam Vishwakarma",
+      "license": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Ghunghroo_Sound_Weared_by_at_Khajuraho_Dance_festival.ogg",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "conch": {
+      "title": "Conch shell.ogg",
+      "author": "David Bolton",
+      "license": "CC BY 2.5",
+      "link": "https://commons.wikimedia.org/wiki/File:Conch_shell.ogg",
+      "terms": "https://creativecommons.org/licenses/by/2.5/"
+    },
+    "flute": {
+      "title": "Bansuri sample E bass.ogg",
+      "author": "Prithwin",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Bansuri_sample_E_bass.ogg",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "elephant": {
+      "title": "Elephant voice - trumpeting.ogg",
+      "author": "தகவலுழவன்",
+      "license": "CC0",
+      "link": "https://commons.wikimedia.org/wiki/File:Elephant_voice_-_trumpeting.ogg",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "trumpet": {
+      "title": "Natural trumpet B-flat.ogg",
+      "author": "ПростоУчастник",
+      "license": "CC0",
+      "link": "https://commons.wikimedia.org/wiki/File:Natural_trumpet_B-flat.ogg",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "lion": {
+      "title": "Lion raring-sound1TamilNadu178.ogg",
+      "author": "த*உழவன்",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Lion_raring-sound1TamilNadu178.ogg",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "fire": {
+      "title": "Fire Crackle.wav",
+      "author": "Dma62",
+      "license": "CC0",
+      "link": "https://commons.wikimedia.org/wiki/File:Fire_Crackle.wav",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "bell": {
+      "title": "Striking a bell 15cm large.ogg",
+      "author": "stephan / pdsounds.org",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Striking_a_bell_15cm_large.ogg",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "bronze": {
+      "title": "Gong or bell vibrant.ogg",
+      "author": "stephan / pdsounds.org",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Gong_or_bell_vibrant.ogg",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "plate": {
+      "title": "Cymbal sounds.ogg",
+      "author": "aradlaw / pdsounds.org",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Cymbal_sounds.ogg",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "bowl": {
+      "title": "Small tibetan singing bowl.ogg",
+      "author": "Cassa342",
+      "license": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Small_tibetan_singing_bowl.ogg",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "thappu": {
+      "title": "A Sound from thappu- Tamilnadu.ogv",
+      "author": "Parvathisri",
+      "license": "CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:A_Sound_from_thappu-_Tamilnadu.ogv",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "tabla": {
+      "title": "Tabla drums demo.oga",
+      "author": "tabladrumsonline",
+      "license": "CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Tabla_drums_demo.oga",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "water": {
+      "title": "On a pebble beach.ogg",
+      "author": "earthcalling / pdsounds.org",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:On_a_pebble_beach.ogg",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/"
+    },
+    "dholak-treble": {
+      "title": "DHOLAK (TREBLE SKIN)",
+      "author": "curesforbrokenhearts",
+      "license": "CC0",
+      "link": "https://freesound.org/people/curesforbrokenhearts/sounds/536871/",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "dholak-bass": {
+      "title": "DHOLAK (BASS SKIN)",
+      "author": "curesforbrokenhearts",
+      "license": "CC0",
+      "link": "https://freesound.org/people/curesforbrokenhearts/sounds/536872/",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  },
+  "samples": {
+    "dhak-bass": {
+      "source": "dhak",
+      "start": 1.902,
+      "seconds": 0.194,
+      "filter": ""
+    },
+    "dhak-flam": {
+      "source": "dhak",
+      "start": 1.61,
+      "seconds": 0.156,
+      "filter": ""
+    },
+    "dhak-open": {
+      "source": "dhak",
+      "start": 10.194,
+      "seconds": 0.219,
+      "filter": ""
+    },
+    "dhak-round": {
+      "source": "dhak",
+      "start": 11.465,
+      "seconds": 0.38,
+      "filter": ""
+    },
+    "dhak-stick": {
+      "source": "dhak",
+      "start": 12.15,
+      "seconds": 0.386,
+      "filter": ""
+    },
+    "dhak-rim": {
+      "source": "dhak",
+      "start": 2.59,
+      "seconds": 0.259,
+      "filter": ""
+    },
+    "burst": {
+      "source": "blast",
+      "start": 80.455,
+      "seconds": 1.08,
+      "filter": ""
+    },
+    "fuse": {
+      "source": "blast",
+      "start": 0.316,
+      "seconds": 0.908,
+      "filter": ""
+    },
+    "fireworks": {
+      "source": "blast",
+      "start": 79.81,
+      "seconds": 1.79,
+      "filter": ""
+    },
+    "crackers": {
+      "source": "blast",
+      "start": 79.15,
+      "seconds": 1.18,
+      "filter": ""
+    },
+    "sky": {
+      "source": "distant",
+      "start": 1.86,
+      "seconds": 1.87,
+      "filter": ""
+    },
+    "lights": {
+      "source": "distant",
+      "start": 33.24,
+      "seconds": 1.11,
+      "filter": ""
+    },
+    "twang": {
+      "source": "bow",
+      "start": 0.437,
+      "seconds": 1.16,
+      "filter": ""
+    },
+    "pluck": {
+      "source": "bow",
+      "start": 6.533,
+      "seconds": 0.98,
+      "filter": ""
+    },
+    "wood-a": {
+      "source": "sticks",
+      "start": 4.052,
+      "seconds": 0.34,
+      "filter": ""
+    },
+    "wood-b": {
+      "source": "sticks",
+      "start": 2.574,
+      "seconds": 0.37,
+      "filter": ""
+    },
+    "wood-c": {
+      "source": "sticks",
+      "start": 3.578,
+      "seconds": 0.3,
+      "filter": ""
+    },
+    "ghungroo": {
+      "source": "anklets",
+      "start": 2.62,
+      "seconds": 1.22,
+      "filter": "highpass=f=4720,highpass=f=4720,highpass=f=4650"
+    },
+    "anklet": {
+      "source": "anklets",
+      "start": 10.56,
+      "seconds": 0.85,
+      "filter": "highpass=f=4800,highpass=f=4800,highpass=f=4800"
+    },
+    "shankh": {
+      "source": "conch",
+      "start": 0.012,
+      "seconds": 1.094,
+      "filter": ""
+    },
+    "shell": {
+      "source": "conch",
+      "start": 2.886,
+      "seconds": 1.106,
+      "filter": ""
+    },
+    "bansuri": {
+      "source": "flute",
+      "start": 0.14,
+      "seconds": 1.44,
+      "filter": ""
+    },
+    "bamboo": {
+      "source": "flute",
+      "start": 2.79,
+      "seconds": 0.75,
+      "filter": ""
+    },
+    "grace": {
+      "source": "flute",
+      "start": 28.87,
+      "seconds": 0.44,
+      "filter": ""
+    },
+    "elephant": {
+      "source": "elephant",
+      "start": 0.008,
+      "seconds": 1.25,
+      "filter": ""
+    },
+    "brass": {
+      "source": "trumpet",
+      "start": 0.002,
+      "seconds": 1.28,
+      "filter": ""
+    },
+    "trumpet": {
+      "source": "trumpet",
+      "start": 2.005,
+      "seconds": 1.31,
+      "filter": ""
+    },
+    "roar": {
+      "source": "lion",
+      "start": 4.79,
+      "seconds": 1.974,
+      "filter": ""
+    },
+    "growl": {
+      "source": "lion",
+      "start": 1.454,
+      "seconds": 1.38,
+      "filter": ""
+    },
+    "fire": {
+      "source": "fire",
+      "start": 19.29,
+      "seconds": 2.6,
+      "filter": "highpass=f=290"
+    },
+    "sparks": {
+      "source": "fire",
+      "start": 24.63,
+      "seconds": 1.67,
+      "filter": "highpass=f=340"
+    },
+    "bell": {
+      "source": "bell",
+      "start": 46.341,
+      "seconds": 2.38,
+      "filter": ""
+    },
+    "chime": {
+      "source": "bell",
+      "start": 0.132,
+      "seconds": 0.51,
+      "filter": ""
+    },
+    "ring": {
+      "source": "bell",
+      "start": 0.641,
+      "seconds": 0.24,
+      "filter": ""
+    },
+    "bronze": {
+      "source": "bronze",
+      "start": 14.134,
+      "seconds": 2.45,
+      "filter": ""
+    },
+    "cymbal": {
+      "source": "plate",
+      "start": 7.218,
+      "seconds": 1.67,
+      "filter": ""
+    },
+    "metal": {
+      "source": "plate",
+      "start": 0.413,
+      "seconds": 1.53,
+      "filter": ""
+    },
+    "singing-bowl": {
+      "source": "bowl",
+      "start": 0,
+      "seconds": 2.56,
+      "filter": ""
+    },
+    "bowl": {
+      "source": "bowl",
+      "start": 8.174,
+      "seconds": 2.52,
+      "filter": ""
+    },
+    "thappu-a": {
+      "source": "thappu",
+      "start": 1.478,
+      "seconds": 0.216,
+      "filter": ""
+    },
+    "thappu-b": {
+      "source": "thappu",
+      "start": 0.259,
+      "seconds": 0.195,
+      "filter": ""
+    },
+    "thappu-c": {
+      "source": "thappu",
+      "start": 2.591,
+      "seconds": 0.257,
+      "filter": ""
+    },
+    "thappu-d": {
+      "source": "thappu",
+      "start": 60.239,
+      "seconds": 0.352,
+      "filter": ""
+    },
+    "thappu-e": {
+      "source": "thappu",
+      "start": 0.013,
+      "seconds": 0.239,
+      "filter": ""
+    },
+    "thappu-f": {
+      "source": "thappu",
+      "start": 65.761,
+      "seconds": 0.179,
+      "filter": ""
+    },
+    "tabla-a": {
+      "source": "tabla",
+      "start": 1.342,
+      "seconds": 0.316,
+      "filter": ""
+    },
+    "tabla-b": {
+      "source": "tabla",
+      "start": 1.664,
+      "seconds": 0.288,
+      "filter": ""
+    },
+    "tabla-c": {
+      "source": "tabla",
+      "start": 144.991,
+      "seconds": 0.218,
+      "filter": ""
+    },
+    "tabla-d": {
+      "source": "tabla",
+      "start": 145.27,
+      "seconds": 0.26,
+      "filter": ""
+    },
+    "tabla-e": {
+      "source": "tabla",
+      "start": 145.594,
+      "seconds": 0.282,
+      "filter": ""
+    },
+    "tabla-f": {
+      "source": "tabla",
+      "start": 2.243,
+      "seconds": 0.119,
+      "filter": ""
+    },
+    "splash": {
+      "source": "water",
+      "start": 2.694,
+      "seconds": 0.972,
+      "filter": "highpass=f=182"
+    },
+    "surf": {
+      "source": "water",
+      "start": 19.0,
+      "seconds": 2.62,
+      "filter": "highpass=f=190"
+    },
+    "wash": {
+      "source": "water",
+      "start": 5.38,
+      "seconds": 1.376,
+      "filter": "highpass=f=200"
+    },
+    "slide": {
+      "source": "water",
+      "start": 20.85,
+      "seconds": 2.55,
+      "filter": "highpass=f=500,highpass=f=460,lowpass=f=5300,acompressor=threshold=0.012:ratio=4:attack=8:release=160"
+    },
+    "dholak-treble": {
+      "source": "dholak-treble",
+      "start": 0,
+      "seconds": 0.38,
+      "filter": "highpass=f=44,volume=-4dB,afade=t=out:st=0.28:d=0.10"
+    },
+    "dholak-bass": {
+      "source": "dholak-bass",
+      "start": 0,
+      "seconds": 0.38,
+      "filter": "highpass=f=44,volume=-4dB,afade=t=out:st=0.28:d=0.10"
+    }
+  }
+}
