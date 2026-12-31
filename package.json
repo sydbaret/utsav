@@ -1,0 +1,17 @@
+{
+  "name": "utsav-festival-switches",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sixteen illustrated Indian festival switches with real instrument sounds and offline exports.",
+  "homepage": "https://sydbaret.github.io/utsav/",
+  "repository": "github:sydbaret/utsav",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node tests/packages.cjs && node tests/interaction.cjs && node tests/drag.cjs && node tests/device.cjs",
+    "test:motion": "node tests/profiles.cjs"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}

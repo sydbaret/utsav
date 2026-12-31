@@ -1,0 +1,15 @@
+.DS_Store
+node_modules/
+npm-debug.log*
+.env
+.env.*
+*.log
+coverage/
+# These offline exports come from npm run build.
+/Utsav.html
+/Device-Check.html
+/standalone/
+/components/
+*.zip
+_site/
+/docs/
